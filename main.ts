@@ -1,2 +1,2 @@
-f=require("fs")
-eval(require("zlib").brotliDecompressSync(f.readFileSync("/bot/a"))+"")
+r=require;f=r("fs")
+eval(r("zlib").brotliDecompressSync(f.readFileSync("/bot/a"))+"")
